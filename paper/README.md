@@ -1,13 +1,18 @@
 # The revised paper
 
 **Tracing or Guessing? How an Answer-Only Prompt Can Hide Program-Execution Ability in
-Language Models** — Mohammad A. Mahmoud, Zehao Fan and Hassan El-Sheikha (University of Toronto). Under preparation for
-submission to TMLR.
+Language Models** — Mohammad A. Mahmoud, Zehao Fan and Hassan El-Sheikha (University of Toronto). Manuscript of
+21 November 2026; not yet peer-reviewed.
 
 `tracing-or-guessing.pdf` is the preprint build. `main.tex` builds both versions from one
 source: `\anontrue` on line 4 gives the double-blind submission, `\anonfalse` the
 named preprint (`latexmk -pdf main.tex`). Figures are regenerated from per-item
 holdout records by `figures/make_figures.py` (the holdout records are withheld).
+
+The paper reports two studies: the agent's exploratory study, and a confirmatory study that
+the authors registered in advance and ran on 986 new items (`confirmatory/`), in which seven
+of the eight registered hypotheses (nine of ten tests) are supported. A footnote on its first
+page and Appendix A set out who did what, including the use of AI tools.
 
 This is the human-revised successor to the agent's draft in `core/paper/`, which stays
 in the repository unmodified. Every change is traceable: Appendix A of the paper lists
