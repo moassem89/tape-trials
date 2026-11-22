@@ -5,8 +5,10 @@ Each package directory carries a MANIFEST.md whose lines are `sha256  path  byte
 This script recomputes every hash and reports matches, mismatches, files the
 manifest lists that are absent, and files present but unlisted.
 
-One absence is expected in the public repository and is reported as WITHHELD
-rather than MISSING: the sealed holdout split (`sealed-holdout/private.jsonl`).
+Two absences are expected in the public repository and are reported as WITHHELD
+rather than MISSING: the sealed holdout split (`sealed-holdout/private.jsonl`) and,
+until its copy is added, the confirmatory study's registered plan PDF
+(`confirmatory/plan/PREREGISTRATION.pdf`, on OSF; see `confirmatory/plan/REGISTRATION.md`).
 Everything else, including the machine-generated paper draft, ships unmodified so
 that its recorded hashes verify.
 """
@@ -21,8 +23,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WITHHELD = {
     "sealed-holdout/private.jsonl": "sealed holdout — never published (see README)",
+    "confirmatory/plan/PREREGISTRATION.pdf": "registered plan PDF — on OSF (plan/REGISTRATION.md); copy not yet added",
 }
-PACKAGES = ["benchmark-corpus", "core", "eval-harness", "results", "sealed-holdout"]
+PACKAGES = ["benchmark-corpus", "confirmatory", "core", "eval-harness", "results", "sealed-holdout"]
 
 
 def sha256(p: Path) -> str:

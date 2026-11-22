@@ -4,8 +4,10 @@
 `(cleaned)` had internal storage identifiers redacted for distribution; no
 result value in it was changed, and the hash is of the copy shipped here. A file
 marked `(corrected)` was edited after generation to fix audit findings (F27/F28
-holdout wording, F31 prompt-hash label, the 11.0% repeat rate, and the toolchain
-section of `REPRODUCE.md`); `(added)` files were not part of the generated kit
+holdout wording, F31 prompt-hash label, the 11.0% repeat rate, the toolchain
+section of `REPRODUCE.md`, and, on 13 November 2026, the F52 run path in
+`REPRODUCE.md` step 3 and `eval-command.sh`, which now calls
+`eval-harness/tasks/holdout/run_local.py`); `(added)` files were not part of the generated kit
 (the toolchain fetch instructions in `wheels/`, which replaced two briefly vendored
 wheels on 6 November 2026). The generated originals of every `(corrected)`
 file are recoverable from this repository's git history.
@@ -15,9 +17,9 @@ agent's text is otherwise byte-identical); `paper/paper.pdf` had the same addres
 redacted from its title block and nothing else.
 
 ```
-13586b6efe56df9a48576befbfb990b699dd3d2fc32dd74933b8071e269705c8  REPRODUCE.md  7998  (corrected)
+880636b457921e460c844a995f7027ddc0d8d9b00e842df66b7d70c30b07b939  REPRODUCE.md  8795  (corrected)
 a4458d377a35db99319246b946e93b5b159e8abee3a2b8c30d60588ee845c467  environment.md  2215  (corrected)
-2b620cb51e33803716850801aa29ebea5cd80ef66eb24baa9e07dfefb63f9fd0  eval-command.sh  2253
+a1f71b2f9b0f742c4ec328173df6ea446a6eb9fcee1fce3e761311b5d41b91df  eval-command.sh  2767  (corrected)
 5dbeb943955b77856bc417e52639c260d2314f362522dcccc29d49ad0d30e05c  model-card.md  17351  (corrected)
 d8a2d32ffc165b4f388f574eee104ad86581bb675eb4495fbda3eff629929102  paper/arxiv.sty  3237
 30b1d18c51232ba1bf8ad4bcde71b0b293aff6adf28e6f2e9b471224c5b3067c  paper/figures/knee.png  137158

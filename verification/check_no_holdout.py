@@ -53,7 +53,10 @@ def main() -> int:
             except Exception:
                 continue
             hit_src = [s for s in sources if s and s in text]
-            hit_rows = [i for i in row_ids if i in text] if f.suffix == ".jsonl" else []
+            # confirmatory/ holds holdout v2, whose ids reuse the same APH-XX-nnnn_iN pattern for
+            # different programs, so only content (program sources) is checked there.
+            in_v2 = "confirmatory" in f.relative_to(ROOT).parts
+            hit_rows = [i for i in row_ids if i in text] if f.suffix == ".jsonl" and not in_v2 else []
             if hit_src or hit_rows:
                 print(f"HOLDOUT CONTENT in {f.relative_to(ROOT)}: {len(hit_src)} program sources, {len(hit_rows)} row ids in a data file")
                 problems += 1
