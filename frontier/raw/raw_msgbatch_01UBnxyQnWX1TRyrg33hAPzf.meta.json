@@ -1,0 +1,19 @@
+{
+  "id": "msgbatch_01UBnxyQnWX1TRyrg33hAPzf",
+  "archived_at": null,
+  "cancel_initiated_at": null,
+  "created_at": "2026-12-07T21:20:54.991420Z",
+  "ended_at": "2026-12-07T21:23:11.927158Z",
+  "expires_at": "2026-12-08T21:20:54.991420Z",
+  "processing_status": "ended",
+  "request_counts": {
+    "canceled": 0,
+    "errored": 0,
+    "expired": 0,
+    "processing": 0,
+    "succeeded": 197
+  },
+  "results_url": "https://api.anthropic.com/v1/messages/batches/msgbatch_01UBnxyQnWX1TRyrg33hAPzf/results",
+  "type": "message_batch",
+  "source_note": "batch_claude-opus-4-8_C3_cot_repeat1.txt"
+}

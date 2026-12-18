@@ -15,6 +15,7 @@ Section 5, Table 2, Appendix A).
 | `plan/REGISTRATION.md` | When and where it was registered, with the anonymous view-only link |
 | `scripts/` | The scripts as run, from the kit `route-b-kit-14Nov-v2` (see below) |
 | `scripts/INSTRUCTIONS.md` | The step-by-step instructions the runner and the verifier followed, with names replaced by roles |
+| `scripts/count_long_replies.py` | Run after the study (14 December 2026), not part of the registered analysis: counts the 14B-CoT replies on half A longer than 4,096 tokens (Qwen2.5 tokenizer), for the output-limit bound in Section 6 and Limitation 2 |
 | `results/results.json`, `results/results.md` | The output of `analyze.py` on the runs: every number and test in the plan |
 | `results/check_public.txt`, `results/check_structure.txt` | The setup checks, on public items, before any run on the new items |
 | `results/check_runs.txt` | The check of the eleven runs' settings and completeness, with the 20 rows for the hand check |

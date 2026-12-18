@@ -25,7 +25,7 @@ WITHHELD = {
     "sealed-holdout/private.jsonl": "sealed holdout — never published (see README)",
     "confirmatory/plan/PREREGISTRATION.pdf": "registered plan PDF — on OSF (plan/REGISTRATION.md); copy not yet added",
 }
-PACKAGES = ["benchmark-corpus", "confirmatory", "core", "eval-harness", "results", "sealed-holdout"]
+PACKAGES = ["benchmark-corpus", "confirmatory", "core", "eval-harness", "frontier", "results", "sealed-holdout"]
 
 
 def sha256(p: Path) -> str:
