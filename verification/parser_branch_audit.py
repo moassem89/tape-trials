@@ -1,15 +1,15 @@
-"""Which branch of the corrected parser decided each released reply (paper §3, footnote 1).
+"""Which branch of the corrected parser decided each released reply (paper, Appendix B).
 
 For every released transcript (public split and the two 7B-R control runs; the confidence
 experiment is checked separately) it classifies the reply by where the scored answer came from:
   tail_after_think                   an object after the last </think>
   whole_reply_no_think               no </think>; the whole reply is the answer region
   whole_reply_after_objectless_tail  </think> present but no object after it, so the object came
-                                     from inside the reasoning (the footnote says this never happens)
+                                     from inside the reasoning (Appendix B says this never happens)
   generated_fallback_ok              only the parser as the agent generated it found an object
   unparsed:<status>                  nothing recovered
 and lists distilled-model replies cut off before closing their reasoning that were scored
-correct (the footnote names two). The footnote's 25,616 replies include 4,688 holdout replies,
+correct (Appendix B names two). The 25,616 replies in Appendix B include 4,688 holdout replies,
 which are withheld; this script covers the 20,928 released ones.
 Run from the repository root: python verification/parser_branch_audit.py"""
 import json, glob, os, sys, collections
